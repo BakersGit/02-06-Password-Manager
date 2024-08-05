@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		5D9A1E452C6102DC007B61FF /* TresorItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E442C6102DC007B61FF /* TresorItem.swift */; };
+		5D9A1E482C61040D007B61FF /* Tresor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E472C61040D007B61FF /* Tresor.swift */; };
 		CE1B2D0A2C60AB8700249AE2 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE1B2D092C60AB8700249AE2 /* main.swift */; };
 /* End PBXBuildFile section */
 
@@ -25,6 +26,7 @@
 
 /* Begin PBXFileReference section */
 		5D9A1E442C6102DC007B61FF /* TresorItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TresorItem.swift; sourceTree = "<group>"; };
+		5D9A1E472C61040D007B61FF /* Tresor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tresor.swift; sourceTree = "<group>"; };
 		CE1B2D062C60AB8700249AE2 /* 02-06 Password Manager */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "02-06 Password Manager"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE1B2D092C60AB8700249AE2 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -48,6 +50,14 @@
 			path = Structs;
 			sourceTree = "<group>";
 		};
+		5D9A1E462C6103F8007B61FF /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				5D9A1E472C61040D007B61FF /* Tresor.swift */,
+			);
+			path = Classes;
+			sourceTree = "<group>";
+		};
 		CE1B2CFD2C60AB8700249AE2 = {
 			isa = PBXGroup;
 			children = (
@@ -68,6 +78,7 @@
 			isa = PBXGroup;
 			children = (
 				CE1B2D092C60AB8700249AE2 /* main.swift */,
+				5D9A1E462C6103F8007B61FF /* Classes */,
 				5D9A1E432C6102CC007B61FF /* Structs */,
 			);
 			path = "02-06 Password Manager";
@@ -133,6 +144,7 @@
 			files = (
 				CE1B2D0A2C60AB8700249AE2 /* main.swift in Sources */,
 				5D9A1E452C6102DC007B61FF /* TresorItem.swift in Sources */,
+				5D9A1E482C61040D007B61FF /* Tresor.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
