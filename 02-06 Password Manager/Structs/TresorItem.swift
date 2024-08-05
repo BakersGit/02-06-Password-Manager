@@ -1,0 +1,12 @@
+//  TresorItem.swift
+//  02-06 Password Manager
+//  Created by Kai Becker on 05.08.24.
+
+import Foundation
+
+struct TresorItem {
+    var id: Int
+    var url: String
+    var username: String
+    var password: String
+}
