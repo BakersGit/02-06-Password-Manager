@@ -1,10 +1,8 @@
 //  main.swift
-//  02-06 Password Manager
-//  Created by Fabian Moreno on 05.08.24.
 
 import Foundation
 
-// 1.3 Methoden testen
+// ---------------- 1.3 Methoden testen
 
 let vault1 = Vault(masterPW: "Password69")
 var vaultItem1 = VaultItem(id: 1234, url: "www.youtube.de", username: "Athos", password: "1a1b")
@@ -13,13 +11,16 @@ var vaultItem3 = VaultItem(id: 1357, url: "www.google.de", username: "Aramis", p
 
 vault1.addVaultItems(vaultItem1, vaultItem2, vaultItem3)
 
-vault1.checkPW(Password: "Password69")
-vault1.checkPW(Password: "Password222")
+// vault1.checkPW(Password: "Password69")
+// vault1.checkPW(Password: "Password222")
 
+// ---------------- 1.4 Menü aufsetzen
 
+// vaultMenu()
 
+// ---------------- 2.1 Neue Instanz + Closure
 
-// 1.4 Menü aufsetzen
+var vaultItem4 = VaultItem(id: 2331, url: "www.crunchyroll.de", username: "Neo", password: "4g4h")
 
-vaultMenu()
-
+vaultItem4.execute(action: printDescription)
+vaultItem4.execute(action: printMemoryInfo)

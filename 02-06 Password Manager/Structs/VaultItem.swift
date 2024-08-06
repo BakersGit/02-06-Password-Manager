@@ -11,4 +11,10 @@ struct VaultItem {
     var url: String
     var username: String
     var password: String
+    
+    func execute (action: () -> ()) {
+        action()
+    }
+
 }
+

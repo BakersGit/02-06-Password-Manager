@@ -15,7 +15,7 @@ func addItem() {
     print("Enter Password: ...")
     let userInputPassword:String? = readLine() ?? ""
     
-    vault1.vaultItems.append(VaultItem(id: 0, url: userInputUrl!, username: userInputUsername!, password: userInputPassword!))
+    vault1.vaultItems.append(VaultItem(id: 123, url: userInputUrl!, username: userInputUsername!, password: userInputPassword!))
 }
 // ---------------------------------------------------
 func vaultMenu () {
