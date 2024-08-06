@@ -2,7 +2,7 @@
 
 import Foundation
 
-// ---------------- 1.3 Methoden testen
+// -------- 1.3 Methoden testen
 
 let vault1 = Vault(masterPW: "Password69")
 var vaultItem1 = VaultItem(id: 1234, url: "www.youtube.de", username: "Athos", password: "1a1b")
@@ -14,13 +14,17 @@ vault1.addVaultItems(vaultItem1, vaultItem2, vaultItem3)
 // vault1.checkPW(Password: "Password69")
 // vault1.checkPW(Password: "Password222")
 
-// ---------------- 1.4 Menü aufsetzen
+// -------- 1.4 Menü aufsetzen
 
 // vaultMenu()
 
-// ---------------- 2.1 Neue Instanz + Closure
+// -------- 2.1 Neue Instanz + Closure
 
 var vaultItem4 = VaultItem(id: 2331, url: "www.crunchyroll.de", username: "Neo", password: "4g4h")
 
 vaultItem4.execute(action: printDescription)
 vaultItem4.execute(action: printMemoryInfo)
+
+// -------- 2.2 Passwort überprüfen
+
+passwordLength(vaultItem4.password)
