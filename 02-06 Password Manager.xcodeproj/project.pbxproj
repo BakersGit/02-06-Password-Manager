@@ -7,8 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		5D9A1E452C6102DC007B61FF /* TresorItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E442C6102DC007B61FF /* TresorItem.swift */; };
-		5D9A1E482C61040D007B61FF /* Tresor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E472C61040D007B61FF /* Tresor.swift */; };
+		5D9A1E452C6102DC007B61FF /* VaultItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E442C6102DC007B61FF /* VaultItem.swift */; };
+		5D9A1E482C61040D007B61FF /* Vault.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E472C61040D007B61FF /* Vault.swift */; };
+		5D9A1E4F2C6114ED007B61FF /* Tag 1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E4E2C6114ED007B61FF /* Tag 1.swift */; };
+		5D9A1E512C6114F6007B61FF /* Tag 2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E502C6114F6007B61FF /* Tag 2.swift */; };
+		5D9A1E532C6114FE007B61FF /* Tag 3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E522C6114FE007B61FF /* Tag 3.swift */; };
+		5D9A1E552C611508007B61FF /* Tag 4.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E542C611508007B61FF /* Tag 4.swift */; };
+		5D9A1E572C611510007B61FF /* Tag 5.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E562C611510007B61FF /* Tag 5.swift */; };
+		5DFD62942C620AAA00E51497 /* Features.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DFD62932C620AAA00E51497 /* Features.swift */; };
 		CE1B2D0A2C60AB8700249AE2 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE1B2D092C60AB8700249AE2 /* main.swift */; };
 /* End PBXBuildFile section */
 
@@ -25,8 +31,14 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		5D9A1E442C6102DC007B61FF /* TresorItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TresorItem.swift; sourceTree = "<group>"; };
-		5D9A1E472C61040D007B61FF /* Tresor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tresor.swift; sourceTree = "<group>"; };
+		5D9A1E442C6102DC007B61FF /* VaultItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultItem.swift; sourceTree = "<group>"; };
+		5D9A1E472C61040D007B61FF /* Vault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vault.swift; sourceTree = "<group>"; };
+		5D9A1E4E2C6114ED007B61FF /* Tag 1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tag 1.swift"; sourceTree = "<group>"; };
+		5D9A1E502C6114F6007B61FF /* Tag 2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tag 2.swift"; sourceTree = "<group>"; };
+		5D9A1E522C6114FE007B61FF /* Tag 3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tag 3.swift"; sourceTree = "<group>"; };
+		5D9A1E542C611508007B61FF /* Tag 4.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tag 4.swift"; sourceTree = "<group>"; };
+		5D9A1E562C611510007B61FF /* Tag 5.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tag 5.swift"; sourceTree = "<group>"; };
+		5DFD62932C620AAA00E51497 /* Features.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features.swift; sourceTree = "<group>"; };
 		CE1B2D062C60AB8700249AE2 /* 02-06 Password Manager */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "02-06 Password Manager"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE1B2D092C60AB8700249AE2 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -45,7 +57,7 @@
 		5D9A1E432C6102CC007B61FF /* Structs */ = {
 			isa = PBXGroup;
 			children = (
-				5D9A1E442C6102DC007B61FF /* TresorItem.swift */,
+				5D9A1E442C6102DC007B61FF /* VaultItem.swift */,
 			);
 			path = Structs;
 			sourceTree = "<group>";
@@ -53,9 +65,21 @@
 		5D9A1E462C6103F8007B61FF /* Classes */ = {
 			isa = PBXGroup;
 			children = (
-				5D9A1E472C61040D007B61FF /* Tresor.swift */,
+				5D9A1E472C61040D007B61FF /* Vault.swift */,
 			);
 			path = Classes;
+			sourceTree = "<group>";
+		};
+		5D9A1E4D2C6114C2007B61FF /* Aufgaben */ = {
+			isa = PBXGroup;
+			children = (
+				5D9A1E4E2C6114ED007B61FF /* Tag 1.swift */,
+				5D9A1E502C6114F6007B61FF /* Tag 2.swift */,
+				5D9A1E522C6114FE007B61FF /* Tag 3.swift */,
+				5D9A1E542C611508007B61FF /* Tag 4.swift */,
+				5D9A1E562C611510007B61FF /* Tag 5.swift */,
+			);
+			path = Aufgaben;
 			sourceTree = "<group>";
 		};
 		CE1B2CFD2C60AB8700249AE2 = {
@@ -78,6 +102,8 @@
 			isa = PBXGroup;
 			children = (
 				CE1B2D092C60AB8700249AE2 /* main.swift */,
+				5DFD62932C620AAA00E51497 /* Features.swift */,
+				5D9A1E4D2C6114C2007B61FF /* Aufgaben */,
 				5D9A1E462C6103F8007B61FF /* Classes */,
 				5D9A1E432C6102CC007B61FF /* Structs */,
 			);
@@ -143,8 +169,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				CE1B2D0A2C60AB8700249AE2 /* main.swift in Sources */,
-				5D9A1E452C6102DC007B61FF /* TresorItem.swift in Sources */,
-				5D9A1E482C61040D007B61FF /* Tresor.swift in Sources */,
+				5D9A1E452C6102DC007B61FF /* VaultItem.swift in Sources */,
+				5D9A1E512C6114F6007B61FF /* Tag 2.swift in Sources */,
+				5DFD62942C620AAA00E51497 /* Features.swift in Sources */,
+				5D9A1E532C6114FE007B61FF /* Tag 3.swift in Sources */,
+				5D9A1E552C611508007B61FF /* Tag 4.swift in Sources */,
+				5D9A1E482C61040D007B61FF /* Vault.swift in Sources */,
+				5D9A1E4F2C6114ED007B61FF /* Tag 1.swift in Sources */,
+				5D9A1E572C611510007B61FF /* Tag 5.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

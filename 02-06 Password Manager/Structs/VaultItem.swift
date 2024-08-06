@@ -4,7 +4,9 @@
 
 import Foundation
 
-struct TresorItem {
+// 1.2 TresorItem modellieren
+
+struct VaultItem {
     var id: Int
     var url: String
     var username: String
