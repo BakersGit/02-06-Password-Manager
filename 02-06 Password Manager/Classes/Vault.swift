@@ -16,6 +16,9 @@ class Vault {
     func addVaultItems(_ i: VaultItem...) {
         vaultItems.append(contentsOf: i)
     }
+    func sortVaultItemsURL () {
+        vaultItems.sort(by:{$0.url<$1.url})
+    }
     func checkPW (Password password: String){
         if password == masterPW {
             for vaultItem in vaultItems {
@@ -32,4 +35,5 @@ class Vault {
             print("❌Wrong Password!❌")
         }
     }
+    
 }

@@ -23,5 +23,24 @@ let printMemoryInfo1 = { () in
 let passwordLength: (String) -> Void = { (password) -> Void in
     if password.count < 6 {
         print("🔏The password must be at least 6 characters long!")
+    }else{
+        print("The choosen password is long enough")
     }
 }
+
+// ------2.3 Tresor durchsuchen
+/*
+let usernameFilter: (VaultItem, String) -> Bool = { vaultItem, filterUsername in
+    return vaultItem.username == filterUsername
+}
+
+
+let userNameFilter: (VaultItem, String) -> Bool = {: VaultItem, input : String) -> Bool in
+    if .username == input {
+        return true
+    }else{
+        return false
+    }
+    
+}
+*/

@@ -41,7 +41,7 @@ Please enter your Masterpassword here:
 func mainMenu () {
         print("""
 1. Add a new Item..
-2. Check all Contents..
+2. Check Vault Contents..
 3. Quit..
 """)
         let userInput: String? = readLine() ?? ""
