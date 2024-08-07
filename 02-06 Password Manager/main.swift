@@ -10,7 +10,7 @@ var vaultItem4 = VaultItem(id: 2331, url: "www.crunchyroll.de", username: "Neo",
 
 vault1.addVaultItems(vaultItem1, vaultItem2, vaultItem3, vaultItem4)
 
-vault1.checkPW(Password: "Password69")
+vault1.checkVault(Password: "Password69")
 // vault1.checkPW(Password: "Password222")
 // vaultMenu()
 // vaultItem4.execute(action: printDescription)
