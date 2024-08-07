@@ -20,5 +20,11 @@ vault1.checkPW(Password: "Password69")
 let filter1 = usernameFilter(vaultItem4, vaultItem1.username)
 print("Username exists:\(filter1)")
 */
-print(vault1.vaultItems)
 vault1.sortVaultItemsURL()
+
+var filter1 = vault1.filterVaultItems(name: "oo")
+print("""
+\(filter1[0].url)
+\(filter1[0].username)
+\(filter1[0].password)
+""")

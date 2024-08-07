@@ -18,26 +18,28 @@ class Vault {
     }
     func sortVaultItemsURL () {
         vaultItems.sort(by:{$0.url<$1.url})
-        
-    func filterVaultItems (name:String) -> [VaultItem] {
-        vaultItems.filter{$0.url.contains(name)}
-
     }
-    func checkPW (Password password: String){
-        if password == masterPW {
-            for vaultItem in vaultItems {
-                print("""
+        
+        func filterVaultItems (name:String) -> [VaultItem] {
+            vaultItems.filter{$0.url.contains(name)}
+            
+        }
+        func checkPW (Password password: String){
+            if password == masterPW {
+                for vaultItem in vaultItems {
+                    print("""
 🆔ID: \(vaultItem.id)
 📡URL: \(vaultItem.url)
 👤Username: \(vaultItem.username)
 🔑Password: \(vaultItem.password)
 ⏛⏛⏛⏛⏛⏛⏛⏛⏛⏛⏛⏛⏛⏛⏛⏛⏛⏛⏛⏛⏛
 """)
+                }
+                
+            } else {
+                print("❌Wrong Password!❌")
             }
-            
-        } else {
-            print("❌Wrong Password!❌")
         }
-    }
-    
+        
+
 }
