@@ -18,6 +18,10 @@ class Vault {
     }
     func sortVaultItemsURL () {
         vaultItems.sort(by:{$0.url<$1.url})
+        
+    func filterVaultItems (name:String) -> [VaultItem] {
+        vaultItems.filter{$0.url.contains(name)}
+
     }
     func checkPW (Password password: String){
         if password == masterPW {
