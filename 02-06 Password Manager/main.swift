@@ -28,3 +28,30 @@ print("""
 \(filter1[0].username)
 \(filter1[0].password)
 """)
+
+
+var button1 = Button(title: " Eintrag hinzufügen") {
+    print("""
+Hinzufügen eines neuen Eintrags
+Geben Sie die Website ein:
+""")
+    let invalid: String = "Invalid Input"
+    let url = readLine() ?? invalid
+    print("Please enter the Username:")
+    let username = readLine() ?? invalid
+    print("Please enter the Password:")
+    let pw = readLine() ?? invalid
+    print("Please enter a User-ID:")
+    let userID = readLine() ?? invalid
+    
+    let newVaultItem = VaultItem(id: Int(userID) ?? 0, url: url, username: username, password: pw)
+    vault1.addVaultItems(newVaultItem)
+    print("Vault Entry succeeded")
+}
+
+vaultItem4.reachability { reachable in
+    if reachable == true {
+        print("Website is reachable!✅")
+    }else{ print("Website is not reachable!❌")
+    }
+}

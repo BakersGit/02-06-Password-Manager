@@ -15,6 +15,11 @@ struct VaultItem {
     func execute (action: () -> ()) {
         action()
     }
-
+    func reachability(success: @escaping (Bool) -> Void) {
+        print("Searching for: \(url)... ")
+        sleep (4)
+        let reachable = Bool.random()
+        success(reachable)
+    }
 }
 

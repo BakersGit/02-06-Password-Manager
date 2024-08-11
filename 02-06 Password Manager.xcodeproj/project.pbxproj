@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		5D157D9A2C65FC200061EDE7 /* Button.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D157D992C65FC200061EDE7 /* Button.swift */; };
 		5D9A1E452C6102DC007B61FF /* VaultItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E442C6102DC007B61FF /* VaultItem.swift */; };
 		5D9A1E482C61040D007B61FF /* Vault.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E472C61040D007B61FF /* Vault.swift */; };
 		5D9A1E4F2C6114ED007B61FF /* Tag 1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9A1E4E2C6114ED007B61FF /* Tag 1.swift */; };
@@ -34,6 +35,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		5D157D992C65FC200061EDE7 /* Button.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Button.swift; sourceTree = "<group>"; };
 		5D9A1E442C6102DC007B61FF /* VaultItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultItem.swift; sourceTree = "<group>"; };
 		5D9A1E472C61040D007B61FF /* Vault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vault.swift; sourceTree = "<group>"; };
 		5D9A1E4E2C6114ED007B61FF /* Tag 1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tag 1.swift"; sourceTree = "<group>"; };
@@ -64,6 +66,7 @@
 			isa = PBXGroup;
 			children = (
 				5D9A1E442C6102DC007B61FF /* VaultItem.swift */,
+				5D157D992C65FC200061EDE7 /* Button.swift */,
 			);
 			path = Structs;
 			sourceTree = "<group>";
@@ -204,6 +207,7 @@
 				5D9A1E552C611508007B61FF /* Tag 4.swift in Sources */,
 				5D9A1E482C61040D007B61FF /* Vault.swift in Sources */,
 				5D9A1E4F2C6114ED007B61FF /* Tag 1.swift in Sources */,
+				5D157D9A2C65FC200061EDE7 /* Button.swift in Sources */,
 				5D9A1E572C611510007B61FF /* Tag 5.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
