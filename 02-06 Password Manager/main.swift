@@ -30,10 +30,10 @@ print("""
 """)
 
 
-var button1 = Button(title: " Eintrag hinzufügen") {
+var button1 = Button(title: "➕Add a new Entry➕") {
     print("""
-Hinzufügen eines neuen Eintrags
-Geben Sie die Website ein:
+Adding a new Vault Entry
+Please enter the Websites Adress:
 """)
     let invalid: String = "Invalid Input"
     let url = readLine() ?? invalid
@@ -55,3 +55,13 @@ vaultItem4.reachability { reachable in
     }else{ print("Website is not reachable!❌")
     }
 }
+// 4.3
+
+var button2 = Button(title: "Activate", action: {
+    print("The Setting has been activated!🟢")
+})
+button2.action()
+button2.changeAction(newAction: {
+    print("The Setting has been deactivated!🔴")
+})
+button2.action()
